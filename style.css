@@ -1,0 +1,82 @@
+body{
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#000;
+font-family:serif;
+overflow:hidden;
+}
+
+.card{
+background:#fff5f5;
+padding:40px 50px;
+border-radius:25px;
+text-align:center;
+animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:scale(.8);}
+to{opacity:1;}
+}
+
+.cute{
+font-size:30px;
+margin-bottom:10px;
+animation:wave 1.5s infinite alternate;
+}
+
+@keyframes wave{
+from{transform:rotate(-5deg);}
+to{transform:rotate(5deg);}
+}
+
+#heart{
+display:grid;
+grid-template-columns:repeat(13,25px);
+gap:3px;
+justify-content:center;
+margin:20px 0;
+}
+
+.block{
+font-size:20px;
+animation:pop .8s ease forwards;
+opacity:0;
+}
+
+@keyframes pop{
+to{
+opacity:1;
+transform:scale(1.2);
+}
+}
+
+h1{
+color:#d6004d;
+font-weight:normal;
+animation:text 2s infinite alternate;
+}
+
+@keyframes text{
+from{opacity:.6;}
+to{opacity:1;}
+}
+
+/* floating hearts */
+
+.float{
+position:fixed;
+bottom:0;
+font-size:20px;
+animation:float 5s linear forwards;
+}
+
+@keyframes float{
+to{
+transform:translateY(-100vh);
+opacity:0;
+}
+}
